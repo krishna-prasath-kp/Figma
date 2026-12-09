@@ -1,5 +1,12 @@
 # Ex09 Event Registration Web Application
-## Date:
+
+Date : 02/12/2026
+
+Name : Krishna Prasath 
+
+Register Number : 26017238
+
+Department : Information Technology
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
